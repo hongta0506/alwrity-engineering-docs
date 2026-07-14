@@ -2,6 +2,8 @@
 
 Cross-repository architecture, SDLC governance, delivery planning, runbooks, and knowledge-graph contracts for ALwrity.
 
+**Delivery board:** https://github.com/users/hongta0506/projects/6
+
 ## Start here
 
 - [CI/CD architecture](architecture/ci-cd.md)
